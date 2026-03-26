@@ -103,7 +103,7 @@ telegramPhoneNumberLabel:"Phone Number",
 telegramPhoneNumberInstructions:"Enter the phone number, including your country code, for 2FA telegram Authentication.",
 
 telegramPhoneUpdate:"Receive a one time code via telegram on your phone.",
-telegramAuthenticator:"telegram Authenticator",
+telegramAuthenticator:"Telegram Authenticator",
 
 
 doSubmitMobile:"Get SMS Code",
