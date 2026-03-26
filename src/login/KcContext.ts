@@ -119,6 +119,27 @@ export type KcContextExtensionPerPage = {
             showTryAnotherWayLink?: boolean,
             }
     },
+    "telegram_mobile_number_form.ftl":{
+        url: { loginAction: string };
+        realm: { displayName: string };
+        countryList?: {
+            code: string;
+            label: string;
+        }[];
+        mobileInputFieldPlaceholder?: string;
+        
+    },
+
+    "login-telegram.ftl":{
+       url: { loginAction: string };
+            messagesPerField: {
+            existsError: () => boolean
+            };
+            maxAttemptsReached?: boolean;
+            auth: {
+            showTryAnotherWayLink?: boolean,
+            }
+    },
 
 
  

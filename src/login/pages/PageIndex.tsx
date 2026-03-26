@@ -24,6 +24,7 @@ const Page_login_oauth_grant = lazy(() => import("./login-oauth-grant"));
 const Page_login_otp = lazy(() => import("./login-otp"));
 const Page_email_code_form = lazy(() => import("./email-code-form"));
 const Page_login_sms = lazy(() => import("./login-sms"));
+const Page_login_telegram = lazy(() => import("./login-telegram"));
 const Page_login_password = lazy(() => import("./login-password"));
 const Page_login_username = lazy(() => import("./login-username"));
 const Page_webauthn_authenticate = lazy(() => import("./webauthn-authenticate"));
@@ -39,6 +40,7 @@ const Page_logout_confirm = lazy(() => import("./logout-confirm"));
 const Page_idp_review_user_profile = lazy(() => import("./idp-review-user-profile"));
 const Page_update_email = lazy(() => import("./update-email"));
 const Page_mobile_number_form = lazy(() => import("./mobile_number_form"));
+const Page_telegram_mobile_number_form = lazy(() => import("./telegram_mobile_number_form"));
 const Page_email_authenticator_setup = lazy(() => import("./email-authenticator-setup"));
 const Page_email_authenticator_setup_form = lazy(() => import("./email-authenticator-setup-form"));
 const Page_select_authenticator = lazy(() => import("./select-authenticator"));
@@ -88,6 +90,8 @@ export function PageIndex() {
                         return <Page_email_code_form />;
                     case "login-sms.ftl":
                         return <Page_login_sms />;
+                    case "login-telegram.ftl":
+                        return <Page_login_telegram />;
                     case "login-username.ftl":
                         return <Page_login_username />;
                     case "login-password.ftl":
@@ -116,6 +120,8 @@ export function PageIndex() {
                         return <Page_idp_review_user_profile />;
                     case "mobile_number_form.ftl":
                         return <Page_mobile_number_form />;
+                    case "telegram_mobile_number_form.ftl":
+                        return <Page_telegram_mobile_number_form />;
                     case "update-email.ftl":
                         return <Page_update_email />;
                     case "email-authenticator-setup.ftl":

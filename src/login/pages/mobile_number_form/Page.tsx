@@ -22,6 +22,7 @@ import { useKcContext } from "@/login/KcContext";
 import { assert } from "tsafe/assert";
 import { Template } from "../../components/Template";
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
  
 export function Page() {
     const { kcContext } = useKcContext();
@@ -41,7 +42,7 @@ const { url,
         >
 
         
-      <div className="w-full max-w-md bg-white  ">
+      <div className="w-full max-w-md   ">
 
         {/* Header */}
         {/* <h1 className="text-2xl font-semibold text-gray-800 text-center mb-4">
@@ -109,15 +110,15 @@ const { url,
               {msg("backToApplication")}
             </a>
 
-            <button
+            <Button
               type="submit"
               name="phonenumber"
          value="true"
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white font-medium py-2.5 rounded-lg transition disabled:opacity-60"
+              
               disabled={disabled}
             >
               {msg("doSubmitMobile")}
-            </button>
+            </Button>
 
           </div>
         </form>

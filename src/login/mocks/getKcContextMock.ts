@@ -101,7 +101,29 @@ const kcContextExtensionPerPage: KcContextExtensionPerPage = {
     
     },
 
+
     "login-sms.ftl":{
+        url: {
+                loginAction: "/login-action"
+            },
+            messagesPerField: {
+                existsError: () => false
+            },
+            maxAttemptsReached: false,
+            auth: {
+            showTryAnotherWayLink: true,
+            }
+    },
+
+    "telegram_mobile_number_form.ftl":{
+        url: { loginAction: "/login-action" },
+        realm: { displayName: "Test Realm" },
+        countryList: [],
+        mobileInputFieldPlaceholder: "Enter your mobile number",
+    
+    },
+
+    "login-telegram.ftl":{
         url: {
                 loginAction: "/login-action"
             },

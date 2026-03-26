@@ -86,6 +86,26 @@ smsPhoneNumberInstructions:"Enter the phone number, including your country code,
 smsPhoneUpdate:"Receive a one time code via SMS on your phone.",
 smsAuthenticator:"SMS Authenticator",
 
+
+
+telegramAuthText:"Your telegram code is %1$s and is valid for %2$d minutes.",
+
+telegramAuthTitle:"Telegram Code",
+telegramAuthLabel:"Telegram Code",
+telegramAuthInstruction:"Enter the code we sent to your device.",
+
+telegramAuthtelegramNotSent:"The telegram could not be sent, because of {0}",
+telegramAuthCodeExpired:"The telegram code has expired.",
+telegramAuthCodeInvalid:"Invalid telegram code entered, please enter it again.",
+
+telegramPhoneNumberTitle:"Please enter your phone number",
+telegramPhoneNumberLabel:"Phone Number",
+telegramPhoneNumberInstructions:"Enter the phone number, including your country code, for 2FA telegram Authentication.",
+
+telegramPhoneUpdate:"Receive a one time code via telegram on your phone.",
+telegramAuthenticator:"telegram Authenticator",
+
+
 doSubmitMobile:"Get SMS Code",
 
 numberFormatFailedToParse:"Failed to parse the phone number, please enter it again.",
@@ -158,6 +178,24 @@ smsPhoneNumberInstructions:"Enter the phone number, including your country code,
 
 smsPhoneUpdate:"Receive a one time code via SMS on your phone.",
 smsAuthenticator:"SMS Authenticator",
+
+
+telegramAuthText:"Your telegram code is %1$s and is valid for %2$d minutes.",
+
+telegramAuthTitle:"Telegram Code",
+telegramAuthLabel:"Telegram Code",
+telegramAuthInstruction:"Enter the code we sent to your device.",
+
+telegramAuthtelegramNotSent:"The telegram could not be sent, because of {0}",
+telegramAuthCodeExpired:"The telegram code has expired.",
+telegramAuthCodeInvalid:"Invalid telegram code entered, please enter it again.",
+
+telegramPhoneNumberTitle:"Please enter your phone number",
+telegramPhoneNumberLabel:"Phone Number",
+telegramPhoneNumberInstructions:"Enter the phone number, including your country code, for 2FA telegram Authentication.",
+
+telegramPhoneUpdate:"Receive a one time code via telegram on your phone.",
+telegramAuthenticator:"telegram Authenticator",
 
 doSubmitMobile:"Get SMS Code",
 
